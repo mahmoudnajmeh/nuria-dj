@@ -1,6 +1,4 @@
-import { ArrowDown, ArrowRight, Volume2 } from 'lucide-react';
-
-const equalizerBars = Array.from({ length: 20 }, (_, index) => index);
+import { ArrowDown, ArrowRight } from 'lucide-react';
 
 export function Hero() {
   return (
@@ -66,15 +64,6 @@ export function Hero() {
         <span>Scroll</span>
         <ArrowDown size={18} strokeWidth={1.35} />
       </a>
-
-      <div className="hero-equalizer" aria-label="Animated audio visualizer">
-        <Volume2 size={17} strokeWidth={1.5} aria-hidden="true" />
-        <div className="hero-equalizer-bars" aria-hidden="true">
-          {equalizerBars.map((bar) => (
-            <span key={bar} />
-          ))}
-        </div>
-      </div>
     </section>
   );
 }
