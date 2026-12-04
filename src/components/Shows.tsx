@@ -2,11 +2,18 @@ import { ArrowUpRight } from 'lucide-react';
 
 const shows = [
   {
-    date: '21 NOV',
+    date: '18 DEC',
+    city: 'Berlin',
+    venue: 'KitKatClub',
+    event: 'PiepShow - DecemberPiep',
+    href: 'https://ra.co/events/2277084',
+  },
+  {
+    date: '31 DEC',
     city: 'Berlin',
     venue: 'Ritter Butzke',
-    event: 'Alan Fitzpatrick · NÚRIA · Techmo',
-    href: 'https://ra.co/dj/nuria-de',
+    event: 'Hippie New Year',
+    href: 'https://ra.co/events/2340655',
   },
 ];
 

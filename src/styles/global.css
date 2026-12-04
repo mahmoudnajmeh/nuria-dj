@@ -242,11 +242,11 @@ img {
 }
 
 .hero h1 {
-  display: grid;
+  display: flex;
   width: fit-content;
   margin: 0;
   font-family: var(--serif);
-  font-size: clamp(112px, 16vw, 278px);
+  font-size: clamp(76px, 11vw, 176px);
   font-weight: 400;
   line-height: 1;
   white-space: nowrap;
@@ -264,7 +264,6 @@ img {
 }
 
 .hero-name-bottom {
-  margin-left: 0.18em;
   color: var(--rose);
 }
 
@@ -1076,10 +1075,6 @@ img {
     padding-left: 28px;
   }
 
-  .hero h1 {
-    font-size: clamp(102px, 24vw, 220px);
-  }
-
   .hero-intro {
     max-width: 430px;
   }
@@ -1219,10 +1214,6 @@ img {
     font-size: clamp(48px, 13vw, 76px);
     line-height: 1;
     letter-spacing: -0.075em;
-  }
-
-  .hero-name-bottom {
-    margin-left: 0.17em;
   }
 
   .hero-intro {
