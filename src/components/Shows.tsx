@@ -61,7 +61,7 @@ export function Shows() {
         </div>
         <div className="booking-panel-contact">
           <span>Management contact</span>
-          <a href="mailto:andrea@miraclemgmt.com"></a>
+          <a href="mailto:andrea@miraclemgmt.com">konfusia@revo-artists.com</a>
         </div>
       </div>
     </section>
